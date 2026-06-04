@@ -15,7 +15,8 @@ This dashboard analyses **255,347 loan records** to uncover patterns in default 
 ## 🗂️ Repository Structure
 
 ```
-├── Power_BI_Loan_Default_Project.pbix     # Power BI report + Dataflow
+├── Power BI Loan Default and Data Flow Project.pbix
+    # Power BI report + Dataflow
 ├── Loan_default.csv                    # Source dataset (255,347 records)
 └── README.md
 ```
